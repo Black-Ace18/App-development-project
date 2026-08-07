@@ -1,4 +1,4 @@
-# Student Project Submission App
+# Student Project Portal
 
 A responsive cross-platform project submission application built using Flutter and Firebase. Developed to streamline project submissions through secure authentication, cloud storage, and an intuitive interface while practicing modern Flutter application architecture and Firebase integration.
 
