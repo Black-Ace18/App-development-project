@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "422318295693",
+    "project_id": "elencio-7c03f",
+    "storage_bucket": "elencio-7c03f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:422318295693:android:f1c33bbacced395901b0c4",
+        "android_client_info": {
+          "package_name": "com.example.my_project"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "422318295693-rfql1d2ms1s5oorpj37cs9go6kj8ur1o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBC5-NVo_8oDDn8kkvkCjETQQR_YgZVxKw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "422318295693-rfql1d2ms1s5oorpj37cs9go6kj8ur1o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "422318295693-j8h359aea7srjn9g8mcs0jh7qfodiudd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.myProject"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
