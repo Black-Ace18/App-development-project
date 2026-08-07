@@ -24,6 +24,10 @@ A responsive cross-platform project submission application built using Flutter a
 - Cloud Firestore
 - Firebase Core
 
-## About
+## Visual Representation
 
-Built a cross-platform student project submission application using Flutter and Firebase to strengthen mobile development skills, cloud integration, authentication, and responsive application design.
+<br>
+
+<p align="center">
+  <img src="./image.png" alt="Portal Screenshot">
+</p>
