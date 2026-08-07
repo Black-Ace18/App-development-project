@@ -1,16 +1,29 @@
-# my_project
+# Student Project Submission App
 
-A new Flutter project.
+A responsive cross-platform project submission application built using Flutter and Firebase. Developed to streamline project submissions through secure authentication, cloud storage, and an intuitive interface while practicing modern Flutter application architecture and Firebase integration.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- User Authentication: Secure login system powered by Firebase Authentication.
+- Project Submission: Upload and manage student project submissions.
+- Project Listing: Browse submitted projects through a dedicated project library.
+- Responsive Design: Optimized interface for different screen sizes.
+- Cloud Backend: Real-time data storage and synchronization using Firebase.
+- Modern UI: Clean Material Design interface with intuitive navigation.
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Flutter
+- Dart
+- Material Design
+- Named Route Navigation
+- Responsive UI
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Firebase
+- Firebase Authentication
+- Cloud Firestore
+- Firebase Core
+
+## About
+
+Built a cross-platform student project submission application using Flutter and Firebase to strengthen mobile development skills, cloud integration, authentication, and responsive application design.
